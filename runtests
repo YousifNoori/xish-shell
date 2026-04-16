@@ -1,0 +1,13 @@
+#!/bin/sh
+
+#
+# Simple test harness for "xish" shell
+#
+
+for file in test*.xish
+do
+	echo "Testing ${file}"
+	./xish -v "${file}"
+	echo " ** exit status $?"
+done
+
